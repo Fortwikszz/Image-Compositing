@@ -1,0 +1,32 @@
+{
+  "pair1_inhaler_gt": {
+    "A": "poisson_raw",
+    "B": "alpha_harm",
+    "C": "poisson_harm",
+    "D": "alpha_raw"
+  },
+  "pair2_koala_gazebo": {
+    "A": "poisson_harm",
+    "B": "poisson_raw",
+    "C": "alpha_raw",
+    "D": "alpha_harm"
+  },
+  "pair3_cat_ears_classroom": {
+    "A": "alpha_harm",
+    "B": "poisson_harm",
+    "C": "poisson_raw",
+    "D": "alpha_raw"
+  },
+  "pair4_backpack_bench": {
+    "A": "alpha_harm",
+    "B": "poisson_raw",
+    "C": "alpha_raw",
+    "D": "poisson_harm"
+  },
+  "pair5_wallet_corridor": {
+    "A": "alpha_harm",
+    "B": "poisson_raw",
+    "C": "poisson_harm",
+    "D": "alpha_raw"
+  }
+}

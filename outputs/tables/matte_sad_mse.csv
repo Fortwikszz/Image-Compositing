@@ -1,0 +1,4 @@
+object,edge_type,unknown_pixels,CF_SAD,CF_MSE,Binary_SAD,Binary_MSE
+koala,fine_fur,6747,1092.69,0.10323,3654.97,0.50659
+cat_ears,fine_fur,14445,964.47,0.01801,5158.59,0.30762
+inhaler,sharp,6402,1127.46,0.08976,2695.56,0.38346

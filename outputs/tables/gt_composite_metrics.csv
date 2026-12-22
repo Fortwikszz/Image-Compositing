@@ -1,0 +1,5 @@
+pair,method,PSNR_full,SSIM_full,LPIPS_full,PSNR_roi,SSIM_roi,LPIPS_roi
+pair1_inhaler_gt,alpha_raw,25.186,0.7156,0.1177,23.056,0.5373,0.211
+pair1_inhaler_gt,alpha_harm,25.272,0.7175,0.1233,23.335,0.5478,0.2411
+pair1_inhaler_gt,poisson_raw,24.511,0.7152,0.1186,21.2,0.539,0.2225
+pair1_inhaler_gt,poisson_harm,24.876,0.7161,0.1244,22.142,0.5438,0.2506

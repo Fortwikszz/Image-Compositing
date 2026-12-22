@@ -1,0 +1,6 @@
+pair,lighting_mismatch,diff_mu_L_before,diff_mu_a_before,diff_mu_b_before,diff_std_L_before,delta_E_before,diff_mu_L_after,diff_mu_a_after,diff_mu_b_after,diff_std_L_after,delta_E_after
+pair1_inhaler_gt,True,17.03,20.71,0.95,6.13,26.83,0.09,0.02,0.01,0.0,0.09
+pair2_koala_gazebo,True,3.44,0.69,2.06,14.75,4.07,0.04,0.06,0.15,2.22,0.17
+pair3_cat_ears_classroom,True,27.91,4.42,2.41,1.23,28.36,0.09,0.01,0.01,0.03,0.09
+pair4_backpack_bench,False,56.36,4.54,24.35,13.56,61.57,0.56,0.04,0.07,9.32,0.57
+pair5_wallet_corridor,True,28.3,14.77,27.0,2.6,41.81,0.09,0.02,0.01,0.0,0.09
