@@ -71,7 +71,7 @@ BACKGROUNDS = {
         "file": "20261220_114120.jpg",
         "crop": (0.0, 0.11, 1.0, 0.59),
         "lighting": "indoor_day",
-        "desc": "Empty ITS classroom desk (aligned to real GT reference 114113)",
+        "desc": "Empty ITS lab desk (aligned to real GT reference 114113)",
     },
     "gt_inhaler_real": {
         "file": "20261220_114113.jpg",
@@ -83,13 +83,13 @@ BACKGROUNDS = {
         "file": "20261220_101459.jpg",
         "crop": (0.0, 0.08, 1.0, 0.66),
         "lighting": "outdoor_day",
-        "desc": "Bright outdoor ITS gazebo seating area (daylight)",
+        "desc": "Bright outdoor ITS plaspen seating area (daylight)",
     },
     "classroom": {
         "file": "20261220_101531.jpg",
         "crop": (0.0, 0.15, 1.0, 0.72),
         "lighting": "indoor_day_window",
-        "desc": "Sunlit ITS classroom desk and chairs",
+        "desc": "Sunlit ITS lab desk and chairs",
     },
     "bench": {
         "file": "20261220_101415.jpg",
@@ -141,7 +141,7 @@ PAIRS = [
         "angle_deg": -8.0,
         "lighting_mismatch": True,
         "zoom_box_norm": (0.34, 0.55, 0.78, 0.96),
-        "notes": "Fine fur + thin ribbon edge #2 + indoor-night vs. bright window classroom",
+        "notes": "Fine fur + thin ribbon edge #2 + indoor-night vs. bright window lab",
     },
     {
         "id": "pair4_backpack_bench",

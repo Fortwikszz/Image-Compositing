@@ -9,7 +9,7 @@
 ## 20 Desember 2026
 - **Apa yang dicoba:**
   - Menghitung penugasan berdasarkan 3 digit terakhir NRP (`017` → Track M, Closed-form matting, `cv2.NORMAL_CLONE`, Lab harmonization).
-  - Mengambil 8 foto latar belakang dan foto acuan (*ground truth*) di beberapa lokasi kampus ITS (koridor, gazebo luar ruangan, tangga, ruang kelas, lab komputer, dan meja kelas untuk foto acuan inhaler FreshCare Sakura serta meja kosongnya) lengkap dengan penanda kertas NRP (`5054241017`) dan tanggal (`20-12-2026`).
+  - Mengambil 8 foto latar belakang dan foto acuan (*ground truth*) di beberapa lokasi kampus ITS (koridor, plaspen luar ruangan, tangga, ruang lab komputer, dan meja lab untuk foto acuan inhaler FreshCare Sakura serta meja kosongnya) lengkap dengan penanda kertas NRP (`5054241017`) dan tanggal (`20-12-2026`).
 - **Hasil singkat:**
   - Terkumpul 8 foto asli beresolusi `4080×3060` (Samsung SM-A236E) dengan metadata EXIF utuh, mencakup variasi pencahayaan dalam dan luar ruangan serta 1 pasangan *ground truth* objek nyata di lokasi target (`20261220_114113.jpg` & `20261220_114120.jpg`).
 - **Keputusan berikutnya:**
@@ -55,7 +55,7 @@
 ## 23 Desember 2026
 - **Apa yang dicoba:**
   - Meninjau seluruh angka metrik (`SAD/MSE`, `PSNR/SSIM/LPIPS`, statistik `Lab`, hasil 3 ablation, dan suara 9 responden) lalu menuliskan **Perbandingan Hipotesis vs. Hasil Eksperimen** secara mandiri pada `HIPOTESIS.md`.
-  - Menyiapkan 3 kasus gagal (*Poisson color bleeding* pada `cat_ears`, perbedaan sudut pandang pada `backpack`/`koala`, serta pergeseran warna Lab harmonization pada `wallet`/`backpack`) dan memperbarui `LOGBOOK.md` serta `AI_DECLARATION.md`.
+  - Menyiapkan 3 kasus gagal (*Poisson color bleeding* pada `cat_ears`, perbedaan angle pandang pada `backpack`/`koala`, serta pergeseran warna Lab harmonization pada `wallet`/`backpack`) dan memperbarui `LOGBOOK.md` serta `AI_DECLARATION.md`.
 - **Hasil singkat:**
   - Seluruh dokumen proses (`HIPOTESIS.md`, `LOGBOOK.md`, `AI_DECLARATION.md`, `README.md`) dan hasil eksperimen siap untuk commit final.
 - **Keputusan berikutnya:**
