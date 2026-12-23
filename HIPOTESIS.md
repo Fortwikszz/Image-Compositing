@@ -19,3 +19,10 @@
 ---
 
 ## Perbandingan Hipotesis vs. Hasil Eksperimen
+
+1. **Matting:**
+   - Sebagian Sesuai, karna objek yang memiliki tepi kurang jelas bisa mendapatkan angka dari metrik evaluasi yang kompetitif dengan benda yang memiliki tepi yang jelas
+2. **Orientasi:**
+   - Sebagian sesuai, Gambar foreground mendapatkan perspektif/sudut yang kurang bisa menyesuaikan dengan backgroundnya, walaupun salah satu contoh dengan Ground Truth mendapatkan skor yang cukup pada mode evaluasi ROI
+3. **Perbandingan Metode:**
+   - Sebagian sesuai, Alpha Blending lebih unggul dibandingkan Poisson blending, namun Harmonization hampir tidak pernah mendapatkan pencahayaan yang cocok untuk membuat gambar terlihat lebih realistis, dan dibuktikan dengan user study bahwa kebanyakan memilih tanpa harmonization

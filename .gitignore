@@ -25,3 +25,7 @@ weights/
 Thumbs.db
 .vscode/
 .idea/
+
+# Raw Google Form responses containing respondent emails (keep only anonymized summary in outputs/)
+data/response*.csv
+data/survey_responses*.csv

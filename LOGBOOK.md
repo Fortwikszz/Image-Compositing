@@ -39,3 +39,24 @@
   - Mengumpulkan penilaian subyektif buta dari ≥ 5 responden menggunakan gambar di `outputs/user_study/`.
   - Menulis analisis **Perbandingan Hipotesis vs. Hasil** di `HIPOTESIS.md` serta analisis **≥ 3 Kasus Gagal** secara mandiri (tanpa AI).
   - Menyusun slide presentasi 14 halaman (`IF_PPT_Template_1`), merekam video demo ≤ 8 menit, dan berlatih live demo `--demo`.
+
+## 22 Desember 2026
+- **Apa yang dicoba:**
+  - Memperbarui format gambar uji subyektif buta menjadi grid `2×2` *full-scene* (`Q1_blind_*.png`–`Q5_blind_*.png`, tanpa kertas NRP dan tanpa nama metode) agar mudah dilihat responden di ponsel, lalu membuat Google Form (`Q1`–`Q5`) dan menyebarkannya ke responden.
+  - Mengecek ulang foto `20261220_101653.jpg` secara langsung dan mengoreksi keterangan izin foto pada `README.md`.
+  - Menjalankan skrip dekoder `scripts/tally_survey.py` pada ekspor CSV Google Form (`data/response1.csv`) terhadap `outputs/user_study/answer_key.json`, serta menambahkan `data/response*.csv` ke `.gitignore` agar email responden tidak ikut ter-commit.
+- **Hasil singkat:**
+  - Terkumpul **9 responden** (45 suara total, melampaui syarat minimal ≥ 5 responden): `Alpha Feather (Raw)` memperoleh **35 suara (77,8%)**, `Alpha Feather + Lab Harm.` **7 suara (15,6%)** (seluruhnya pada `pair2_koala_gazebo`), `Poisson NORMAL + Lab Harm.` **2 suara (4,4%)**, dan `Poisson NORMAL (Raw)` **1 suara (2,2%)**.
+  - Tabel ringkasan anonim tersimpan di `outputs/tables/user_study_results.csv` dan grafik di `outputs/user_study/user_study_chart.png`.
+- **Keputusan berikutnya:**
+  - Menuliskan analisis perbandingan hipotesis vs. hasil di `HIPOTESIS.md` secara mandiri.
+  - Menyusun presentasi wajib 14 slide (`IF_PPT_Template_1`) dan merekam video demo ≤ 8 menit.
+
+## 23 Desember 2026
+- **Apa yang dicoba:**
+  - Meninjau seluruh angka metrik (`SAD/MSE`, `PSNR/SSIM/LPIPS`, statistik `Lab`, hasil 3 ablation, dan suara 9 responden) lalu menuliskan **Perbandingan Hipotesis vs. Hasil Eksperimen** secara mandiri pada `HIPOTESIS.md`.
+  - Menyiapkan 3 kasus gagal (*Poisson color bleeding* pada `cat_ears`, perbedaan sudut pandang pada `backpack`/`koala`, serta pergeseran warna Lab harmonization pada `wallet`/`backpack`) dan memperbarui `LOGBOOK.md` serta `AI_DECLARATION.md`.
+- **Hasil singkat:**
+  - Seluruh dokumen proses (`HIPOTESIS.md`, `LOGBOOK.md`, `AI_DECLARATION.md`, `README.md`) dan hasil eksperimen siap untuk commit final.
+- **Keputusan berikutnya:**
+  - Menyelesaikan slide presentasi (`.pptx` & `.pdf`), merekam video demo ≤ 8 menit, mengumpulkan di myITS Classroom sebelum `23:59 WIB`, dan bersiap untuk *live demo* di hadapan dosen.
